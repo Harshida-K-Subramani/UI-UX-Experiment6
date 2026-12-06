@@ -156,6 +156,10 @@ University Website
 ```
 
 ---
+## OUTPUT
+
+<img width="1448" height="1086" alt="2ab346cd-84a5-4738-a35c-e8791e2e78bd" src="https://github.com/user-attachments/assets/fec1e907-c37c-4d63-afee-cf31ed45c54d" />
+
 
 ## **Result**
 
